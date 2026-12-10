@@ -1,5 +1,7 @@
 # GadgetStore
 
+[![CI](https://github.com/erazulpkharov-arch/gadgetstore/actions/workflows/ci.yml/badge.svg)](https://github.com/erazulpkharov-arch/gadgetstore/actions/workflows/ci.yml)
+
 Интернет-магазин электроники для Казахстана: HTML/CSS/JavaScript на фронтенде, Node.js и встроенный SQLite на сервере.
 Внешние npm-зависимости не нужны, сайт работает без интернета (фото товаров и иконки лежат в проекте).
 
@@ -65,8 +67,18 @@ npm start
 `npm run check` — синтаксис, `npm test` — API-тесты (заказы, аккаунты, промокоды, отзывы, админка),
 `python -m pytest tests/test_uat.py` — UAT-сценарии.
 
+## Управление проектом
+| Что | Где |
+|---|---|
+| Устав проекта, стейкхолдеры, story map и NFR | `docs/project-charter.md`, `docs/stakeholders-comms.md`, `docs/story-map-nfr.md` |
+| Архитектурные решения (ADR-001…003) | `docs/adr/` |
+| Релиз-план, runbook, постмортем | `docs/lab10-release-plan.md`, `docs/lab11-runbook.md`, `docs/lab11-postmortem.md` |
+| Результаты лабораторных 5–15 (метрики, отчёты) | `output/` |
+| PM-инструменты (AI-отчёт, DORA, WSJF-дашборд) | `tools/`, `dashboard/` |
+| CI/CD | `.github/workflows/` (CI, Release readiness, Weekly PM status) |
+| Порядок работы, история изменений, безопасность | `CONTRIBUTING.md`, `CHANGELOG.md`, `SECURITY.md` |
+
 ## Ограничения
 Оплата происходит при получении; онлайн-эквайринг и рассылка писем не подключены.
 Для публичного запуска нужны HTTPS, свой пароль администратора и платёжный провайдер.
 Файлы `app.py`, `init.sql`, `requirements.txt` и `setup.sh` — материалы прежней версии, текущий запуск их не использует.
-Копия файлов до доработки лежит в `_backup_v2/`.

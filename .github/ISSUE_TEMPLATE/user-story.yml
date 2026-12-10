@@ -1,0 +1,41 @@
+name: User story
+description: Жаңа пайдаланушы талабы (бэклог элементі)
+title: "US-XX — "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      description: "Мен [рөл] ретінде [мүмкіндік] алғым келеді, себебі [пайда]."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Қабылдау критерийлері (Given / When / Then)
+      value: |
+        - Given ...
+          When ...
+          Then ...
+    validations:
+      required: true
+  - type: dropdown
+    id: increment
+    attributes:
+      label: Инкремент
+      options:
+        - "I1 — Тауар таңдау"
+        - "I2 — Тапсырыс"
+        - "I3 — Қабылдау"
+        - "Бэклог (жоспарланбаған)"
+  - type: dropdown
+    id: size
+    attributes:
+      label: Көлем (story point)
+      options: ["1", "2", "3", "5", "8", "13"]
+  - type: textarea
+    id: wsjf
+    attributes:
+      label: WSJF бағасы (міндетті емес)
+      description: "Business value + Time criticality + Risk reduction / Job size"

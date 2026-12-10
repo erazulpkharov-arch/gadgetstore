@@ -1,0 +1,42 @@
+name: Ақау туралы хабарлама
+description: Сайттағы қате немесе күтпеген әрекет
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Қайталау қадамдары
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Күтілген нәтиже
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Нақты нәтиже
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Маңыздылығы
+      options:
+        - "S1 — тапсырыс қабылданбайды / деректер жоғалады"
+        - "S2 — негізгі функция бұзылған, айналып өтуге болады"
+        - "S3 — ұсақ ақау, интерфейс"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Орта
+      description: "Браузер, ОЖ, сайт нұсқасы немесе commit"
