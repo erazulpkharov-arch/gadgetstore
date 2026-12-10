@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Quality checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install declared dependencies
+        run: npm install --ignore-scripts
+      - name: Static syntax check
+        run: npm run check
+      - name: API and persistence tests
+        run: npm test
+
+  security:
+    name: Dependency and filesystem scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Trivy filesystem scan
+        uses: aquasecurity/trivy-action@0.33.1
+        with:
+          scan-type: fs
+          scan-ref: .
+          format: table
+          exit-code: '1'
+          ignore-unfixed: true
+          severity: HIGH,CRITICAL
+
+  container-smoke:
+    name: Container smoke test
+    needs: [quality, security]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build --tag gadgetstore:${{ github.sha }} .
+      - name: Start container
+        run: docker run -d --name gadgetstore -p 127.0.0.1:5000:5000 gadgetstore:${{ github.sha }}
+      - name: Health check
+        run: curl --fail --retry 10 --retry-connrefused http://127.0.0.1:5000/api/health
+      - name: Container log on failure
+        if: failure()
+        run: docker logs gadgetstore || true

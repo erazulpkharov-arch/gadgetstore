@@ -1,0 +1,23 @@
+{
+  "repository": "erazulpkharov-arch/gadgetstore",
+  "window_days": 90,
+  "collected_at": "2026-11-05T10:27:56.124351+00:00",
+  "source": "GitHub Actions API",
+  "api_error": null,
+  "runs_observed": 0,
+  "completed_runs": 0,
+  "successful_runs": 0,
+  "failed_runs": 0,
+  "dora": {
+    "deployment_frequency_per_week": null,
+    "lead_time_for_changes_hours": null,
+    "change_failure_rate_percent": null,
+    "time_to_restore_hours": null
+  },
+  "engineering_proxies": {
+    "successful_ci_runs_per_week": null,
+    "ci_failure_rate_percent": null,
+    "median_ci_duration_hours": null
+  },
+  "note": "DORA deployment frequency, lead time, change failure rate and MTTR are N/A until a real deployment workflow records environment/release events. CI proxies are shown separately and are not substituted for DORA."
+}

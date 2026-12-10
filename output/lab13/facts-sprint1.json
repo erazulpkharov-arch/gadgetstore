@@ -1,0 +1,80 @@
+{
+  "period": {
+    "start": "2026-10-01",
+    "end": "2026-10-14"
+  },
+  "commits_total": 9,
+  "commit_active_days": [
+    "2026-10-08"
+  ],
+  "commit_messages_with_counts": {
+    "Update GadgetStore_Lab6.ipynb": 1,
+    "Delete monte_carlo.py": 1,
+    "Delete GadgetStore_Lab6_Submission.zip": 1,
+    "Delete GadgetStore_Lab6_Slide.pptx": 1,
+    "Delete GadgetStore_Lab6.ipynb": 1,
+    "Add files via upload": 3,
+    "lab6": 1
+  },
+  "issues_created_in_period": 19,
+  "issues_closed_in_period": [
+    {
+      "number": 19,
+      "title": "US-02 — Авторизация"
+    },
+    {
+      "number": 18,
+      "title": "US-01 — Пайдаланушыны тіркеу"
+    }
+  ],
+  "issues_open_at_end": 17,
+  "open_issues_older_than_14_days": [],
+  "oldest_open_issue_age_days": 13,
+  "open_issues_without_assignee": 14,
+  "open_issues_without_labels": 0,
+  "possible_duplicate_open_stories": {
+    "US-05": [
+      5,
+      16
+    ],
+    "US-06": [
+      6,
+      17
+    ],
+    "US-08": [
+      8,
+      15
+    ],
+    "US-09": [
+      9,
+      14
+    ],
+    "US-10": [
+      10,
+      12
+    ],
+    "US-11": [
+      11,
+      13
+    ]
+  },
+  "open_issue_titles": [
+    "#1 US-01 — Пайдаланушыны тіркеу",
+    "#2 US-02 — Авторизация",
+    "#3 US-03 — Тауар каталогы",
+    "#4 US-04 — Тауарды іздеу",
+    "#5 US-05 — Тауарларды сүзгілеу",
+    "#6 US-06 — Тауар сипаттамасы",
+    "#7 US-07 — Тауар бағасы",
+    "#8 US-08 — PC Builder",
+    "#9 US-09 — Үйлесімділікті тексеру",
+    "#10 US-10 — Себетке қосу",
+    "#11 US-11 — Себеттен өшіру",
+    "#12 US-10 — Себетке қосу",
+    "#13 US-11 — Себеттен өшіру",
+    "#14 US-09 — Үйлесімділікті тексеру",
+    "#15 US-08 — PC Builder",
+    "#16 US-05 — Тауарларды сүзгілеу",
+    "#17 US-06 — Тауар сипаттамасы"
+  ]
+}

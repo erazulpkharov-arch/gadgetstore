@@ -1,0 +1,47 @@
+name: Release readiness
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Release version, for example v0.1.0
+        required: true
+        type: string
+      environment:
+        description: Target environment
+        required: true
+        default: staging
+        type: choice
+        options: [staging, production]
+
+permissions:
+  contents: read
+
+jobs:
+  release-gate:
+    name: Manual release gate
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --ignore-scripts
+      - run: npm run check
+      - run: npm test
+      - name: Build release image
+        run: docker build --tag gadgetstore:${{ inputs.version }} .
+      - name: Generate immutable release manifest
+        run: |
+          mkdir -p release
+          printf '{"version":"%s","sha":"%s","environment":"%s","createdAt":"%s"}\n' \
+            "${{ inputs.version }}" "$GITHUB_SHA" "${{ inputs.environment }}" "$(date -u +%FT%TZ)" > release/manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-${{ inputs.version }}
+          path: release/manifest.json
+
+# Deployment credentials are deliberately not stored in this coursework repository.
+# Before a real production deployment, configure an approved environment, registry
+# credentials, a deployment target, and execute docs/lab10-release-plan.md.

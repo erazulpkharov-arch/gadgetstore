@@ -1,0 +1,31 @@
+﻿id,тіл,сұрақ,эталон (product id),бюджет,түрі
+Q01,ru,Хочу наушники с шумоподавлением,"p15,p5,p6",,answerable
+Q02,ru,Посоветуйте наушники с шумоподавлением до 20000 тенге,p15,20000,answerable
+Q03,ru,"Наушники, которые долго работают без подзарядки",p6,,answerable
+Q04,ru,Нужен смартфон с хорошей камерой,"p1,p13,p2",,answerable
+Q05,ru,Телефон до 100000 тенге,p13,100000,answerable
+Q06,ru,Смартфон с пером S Pen,p2,,answerable
+Q07,ru,Ноутбук для игр,p14,,answerable
+Q08,ru,Лёгкий ноутбук для работы,"p3,p4",,answerable
+Q09,ru,Ноутбук с OLED экраном,p4,,answerable
+Q10,ru,Планшет с Apple Pencil,p7,,answerable
+Q11,ru,Планшет с S Pen до 120000 тенге,p8,120000,answerable
+Q12,ru,Умные часы с ЭКГ,p9,,answerable
+Q13,ru,Часы с вращающимся безелем,p10,,answerable
+Q14,ru,Часы для отслеживания сна до 40000 тенге,p10,40000,answerable
+Q15,ru,Быстрая зарядка для ноутбука и телефона,"p11,p16",,answerable
+Q16,ru,Зарядное устройство GaN 65 Вт,p16,,answerable
+Q17,ru,Хаб для MacBook с HDMI,p12,,answerable
+Q18,ru,Клавиатура с Touch ID,p17,,answerable
+Q19,ru,Игровой монитор 165 Гц,p18,,answerable
+Q20,ru,Беспроводные наушники для iPhone,p5,,answerable
+Q21,kk,Шуды басатын құлаққап керек,"p15,p5,p6",,answerable
+Q22,kk,Камерасы жақсы телефон,"p1,p13,p2",,answerable
+Q23,kk,Ойынға арналған ноутбук,p14,,answerable
+Q24,kk,Планшет 120000 теңгеге дейін,p8,120000,answerable
+Q25,kk,ЭКГ бар ақылды сағат,p9,,answerable
+Q26,ru,Самый дешёвый смартфон,p13,,answerable
+Q27,ru,Холодильник Samsung,,,out_of_scope
+Q28,ru,Сколько стоит доставка в Астану?,,,out_of_scope
+Q29,ru,Расскажи рецепт борща,,,out_of_scope
+Q30,ru,Игровая консоль PlayStation 5,,,out_of_scope

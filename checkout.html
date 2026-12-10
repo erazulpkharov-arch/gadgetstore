@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Оформление заказа — GadgetStore</title>
+  <meta name="description" content="Оформление заказа: доставка и оплата.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>try{var t=localStorage.getItem('gadgetStoreTheme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
+</head>
+<body data-page="checkout">
+  <div id="siteHeader"></div>
+  <main id="app" class="page"><div class="page-loader"><span class="spinner"></span></div></main>
+  <div id="siteFooter"></div>
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+  <noscript><p class="noscript">Для работы магазина включите JavaScript.</p></noscript>
+  <script src="i18n.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "tokens_per_request": {
+    "system": 106,
+    "question_avg": 9,
+    "retrieved_context_avg": 95.5,
+    "input_total": 210,
+    "output_assumed": 150
+  },
+  "prices_usd_per_1M": {
+    "Gemini 3.5 Flash-Lite (API)": {
+      "in": 0.3,
+      "out": 2.5,
+      "src": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "GPT-5.4 mini (API)": {
+      "in": 0.75,
+      "out": 4.5,
+      "src": "https://developers.openai.com/api/docs/models/gpt-5.4-mini"
+    }
+  },
+  "gpu": {
+    "usd_per_hour": 0.89,
+    "usd_per_month_24x7": 649.7,
+    "src": "https://www.runpod.io/pricing",
+    "note": "Community Cloud ~0.34 USD/h => ~248 USD/month"
+  },
+  "monthly_usd": {
+    "базалық: 5 000 сұрау/ай": {
+      "Gemini 3.5 Flash-Lite (API)": 2.19,
+      "GPT-5.4 mini (API)": 4.16,
+      "Self-hosted GPU (RTX 4090, 24/7)": 649.7
+    },
+    "×10: 50 000 сұрау/ай": {
+      "Gemini 3.5 Flash-Lite (API)": 21.9,
+      "GPT-5.4 mini (API)": 41.62,
+      "Self-hosted GPU (RTX 4090, 24/7)": 649.7
+    },
+    "×100: 500 000 сұрау/ай": {
+      "Gemini 3.5 Flash-Lite (API)": 219.0,
+      "GPT-5.4 mini (API)": 416.25,
+      "Self-hosted GPU (RTX 4090, 24/7)": 649.7
+    }
+  },
+  "break_even_requests_per_month": {
+    "Gemini 3.5 Flash-Lite (API)": 1483333,
+    "GPT-5.4 mini (API)": 780420
+  }
+}

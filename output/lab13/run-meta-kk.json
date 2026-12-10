@@ -1,0 +1,14 @@
+{
+  "sprint1": {
+    "seconds": 16.1,
+    "prompt_tokens": 1194,
+    "output_tokens": 592,
+    "model": "gemma3:4b"
+  },
+  "sprint2": {
+    "seconds": 14.1,
+    "prompt_tokens": 1577,
+    "output_tokens": 505,
+    "model": "gemma3:4b"
+  }
+}

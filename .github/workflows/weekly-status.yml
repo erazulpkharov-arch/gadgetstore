@@ -1,0 +1,34 @@
+name: Weekly PM status report
+
+on:
+  schedule:
+    - cron: '0 4 * * 1'   # Monday 04:00 UTC = 09:00 Asia/Qyzylorda
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+
+jobs:
+  report:
+    name: Draft status report
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Ollama and model
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:11434/api/tags && break; sleep 2; done
+          ollama pull gemma3:4b
+      - name: Build report draft
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/pm_assistant.py --last-days 14 --out status-report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: status-report-draft
+          path: status-report/

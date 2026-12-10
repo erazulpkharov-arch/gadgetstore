@@ -1,0 +1,17 @@
+# Lab 11: demo monitoring stand. Start: docker compose -f docker-compose.monitoring.yml up -d
+# Uptime Kuma UI: http://localhost:3001 (create the admin account yourself on first open).
+# Monitors to add (see docs/lab11-monitoring.md):
+#   1. HTTP  http://host.docker.internal:5000/api/health        every 60s, keyword "ok"
+#   2. HTTP  http://host.docker.internal:5000/api/products      every 60s, keyword "id"
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    ports:
+      - "127.0.0.1:3001:3001"
+    volumes:
+      - kuma_data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
+volumes:
+  kuma_data:

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "p1",
+    "title": "Apple iPhone 15 Pro 256 ГБ",
+    "brand": "Apple",
+    "category": "phones",
+    "price": 119990,
+    "rating": 4.9,
+    "badge": "hit",
+    "isNew": true,
+    "stock": 15,
+    "image": "img/p1.jpg",
+    "short": "Флагманский смартфон с камерой профессионального уровня.",
+    "specs": [
+      "Дисплей 6.1\" OLED 120 Гц",
+      "Тройная камера 48 Мп",
+      "Процессор Apple A17 Pro",
+      "Поддержка 5G, eSIM"
+    ]
+  },
+  {
+    "id": "p2",
+    "title": "Samsung Galaxy S24 Ultra 512 ГБ",
+    "brand": "Samsung",
+    "category": "phones",
+    "price": 129990,
+    "oldPrice": 144990,
+    "rating": 4.8,
+    "badge": "hit",
+    "isNew": true,
+    "stock": 12,
+    "image": "img/p2.jpg",
+    "short": "Флагман с перьевым вводом и передовой камерой.",
+    "specs": [
+      "Дисплей 6.8\" Dynamic AMOLED 120 Гц",
+      "Камера 200 Мп",
+      "S Pen в комплекте",
+      "Поддержка 5G"
+    ]
+  },
+  {
+    "id": "p3",
+    "title": "Apple MacBook Air 15\" M2 16/512 ГБ",
+    "brand": "Apple",
+    "category": "laptops",
+    "price": 149990,
+    "rating": 4.9,
+    "badge": "hit",
+    "isNew": false,
+    "stock": 8,
+    "image": "img/p3.jpg",
+    "short": "Лёгкий и мощный ноутбук для работы и творчества.",
+    "specs": [
+      "Чип Apple M2",
+      "Дисплей 15.3\" Liquid Retina",
+      "Вес 1.5 кг",
+      "До 18 часов автономной работы"
+    ]
+  },
+  {
+    "id": "p4",
+    "title": "Dell XPS 13 Plus OLED 16/1 ТБ",
+    "brand": "Dell",
+    "category": "laptops",
+    "price": 179990,
+    "oldPrice": 199990,
+    "rating": 4.7,
+    "badge": "premium",
+    "isNew": true,
+    "stock": 4,
+    "image": "img/p4.jpg",
+    "short": "Компактный ультрабук с безрамочным OLED‑дисплеем.",
+    "specs": [
+      "Intel Core i7 13‑го поколения",
+      "Дисплей 13.4\" OLED",
+      "Сенсорная панель вместо клавиш F",
+      "Корпус из алюминия и стекла"
+    ]
+  },
+  {
+    "id": "p5",
+    "title": "Apple AirPods Pro 2",
+    "brand": "Apple",
+    "category": "headphones",
+    "price": 29990,
+    "rating": 4.8,
+    "badge": "hit",
+    "isNew": false,
+    "stock": 30,
+    "image": "img/p5.jpg",
+    "short": "Беспроводные наушники с активным шумоподавлением.",
+    "specs": [
+      "Активное шумоподавление",
+      "Прозрачный режим",
+      "До 6 часов проигрывания",
+      "Зарядка MagSafe"
+    ]
+  },
+  {
+    "id": "p6",
+    "title": "Sony WH‑1000XM5",
+    "brand": "Sony",
+    "category": "headphones",
+    "price": 34990,
+    "oldPrice": 41990,
+    "rating": 4.9,
+    "badge": "premium",
+    "isNew": false,
+    "stock": 18,
+    "image": "img/p6.jpg",
+    "short": "Оверхед‑наушники с лучшим шумоподавлением.",
+    "specs": [
+      "До 30 часов работы",
+      "Фирменное шумоподавление",
+      "Поддержка LDAC, Hi‑Res Audio",
+      "Быстрая зарядка"
+    ]
+  },
+  {
+    "id": "p7",
+    "title": "iPad Pro 12.9\" M2 256 ГБ",
+    "brand": "Apple",
+    "category": "tablets",
+    "price": 139990,
+    "rating": 4.8,
+    "badge": "new",
+    "isNew": true,
+    "stock": 6,
+    "image": "img/p7.jpg",
+    "short": "Планшет профессионального уровня для работы и творчества.",
+    "specs": [
+      "Чип Apple M2",
+      "Дисплей 12.9\" Liquid Retina XDR",
+      "Поддержка Apple Pencil 2",
+      "До 10 часов автономной работы"
+    ]
+  },
+  {
+    "id": "p8",
+    "title": "Samsung Galaxy Tab S9 Ultra 256 ГБ",
+    "brand": "Samsung",
+    "category": "tablets",
+    "price": 119990,
+    "oldPrice": 134990,
+    "rating": 4.7,
+    "badge": "premium",
+    "isNew": true,
+    "stock": 3,
+    "image": "img/p8.jpg",
+    "short": "Большой AMOLED‑планшет с S Pen в комплекте.",
+    "specs": [
+      "Дисплей 14.6\" Dynamic AMOLED 2X",
+      "S Pen в комплекте",
+      "Поддержка DeX",
+      "Четыре динамика AKG"
+    ]
+  },
+  {
+    "id": "p9",
+    "title": "Apple Watch Series 9 45 мм",
+    "brand": "Apple",
+    "category": "watches",
+    "price": 49990,
+    "rating": 4.8,
+    "badge": "hit",
+    "isNew": false,
+    "stock": 14,
+    "image": "img/p9.jpg",
+    "short": "Смарт‑часы с продвинутыми функциями здоровья.",
+    "specs": [
+      "Датчик ЭКГ и кислорода в крови",
+      "Яркий OLED‑дисплей",
+      "Apple Pay",
+      "До 18 часов работы"
+    ]
+  },
+  {
+    "id": "p10",
+    "title": "Samsung Galaxy Watch6 Classic 47 мм",
+    "brand": "Samsung",
+    "category": "watches",
+    "price": 39990,
+    "oldPrice": 46990,
+    "rating": 4.6,
+    "badge": "new",
+    "isNew": true,
+    "stock": 10,
+    "image": "img/p10.jpg",
+    "short": "Смарт‑часы в классическом корпусе с физическим безелем.",
+    "specs": [
+      "Вращающийся безель",
+      "Отслеживание сна и тренировок",
+      "NFC‑платежи",
+      "До 40 часов работы"
+    ]
+  },
+  {
+    "id": "p11",
+    "title": "MagSafe зарядное устройство 20 Вт",
+    "brand": "Apple",
+    "category": "accessories",
+    "price": 3990,
+    "rating": 4.7,
+    "badge": "accessory",
+    "isNew": false,
+    "stock": 40,
+    "image": "img/p11.jpg",
+    "short": "Компактный блок питания для быстрой зарядки устройств Apple.",
+    "specs": [
+      "Выходная мощность 20 Вт",
+      "Порт USB‑C",
+      "Компактный размер",
+      "Поддержка быстрой зарядки iPhone"
+    ]
+  },
+  {
+    "id": "p12",
+    "title": "USB‑C хаб 7‑в‑1 для MacBook",
+    "brand": "Baseus",
+    "category": "accessories",
+    "price": 7990,
+    "rating": 4.5,
+    "badge": "accessory",
+    "isNew": true,
+    "stock": 25,
+    "image": "img/p12.jpg",
+    "short": "Многофункциональный хаб с HDMI, USB и картридером.",
+    "specs": [
+      "HDMI 4K 60 Гц",
+      "2× USB‑A, 1× USB‑C",
+      "Слот для SD и microSD",
+      "Корпус из алюминия"
+    ]
+  },
+  {
+    "id": "p13",
+    "title": "Xiaomi 14 256 ГБ",
+    "brand": "Xiaomi",
+    "category": "phones",
+    "price": 69990,
+    "rating": 4.6,
+    "badge": "new",
+    "isNew": true,
+    "stock": 20,
+    "image": "img/p13.jpg",
+    "short": "Производительный смартфон с камерой Leica и быстрой зарядкой.",
+    "specs": [
+      "Дисплей 6.36\" AMOLED 120 Гц",
+      "Камера Leica 50 Мп",
+      "Быстрая зарядка 90 Вт",
+      "Поддержка 5G, Wi‑Fi 7"
+    ]
+  },
+  {
+    "id": "p14",
+    "title": "ASUS ROG Zephyrus G16 RTX 4070",
+    "brand": "ASUS",
+    "category": "laptops",
+    "price": 189990,
+    "oldPrice": 214990,
+    "rating": 4.7,
+    "badge": "gaming",
+    "isNew": true,
+    "stock": 2,
+    "image": "img/p14.jpg",
+    "short": "Игровой ноутбук с мощной графикой и быстрой матрицей.",
+    "specs": [
+      "Intel Core i9",
+      "GeForce RTX 4070",
+      "Дисплей 16\" 240 Гц",
+      "Подсветка клавиатуры RGB"
+    ]
+  },
+  {
+    "id": "p15",
+    "title": "Nothing Ear (2)",
+    "brand": "Nothing",
+    "category": "headphones",
+    "price": 16990,
+    "rating": 4.4,
+    "badge": "new",
+    "isNew": true,
+    "stock": 22,
+    "image": "img/p15.jpg",
+    "short": "Прозрачные TWS‑наушники с ANC и стильным дизайном.",
+    "specs": [
+      "Активное шумоподавление",
+      "Прозрачный корпус",
+      "До 6 часов работы",
+      "Защита IP54"
+    ]
+  },
+  {
+    "id": "p16",
+    "title": "Baseus GaN зарядное устройство 65 Вт",
+    "brand": "Baseus",
+    "category": "accessories",
+    "price": 4990,
+    "oldPrice": 6990,
+    "rating": 4.8,
+    "badge": "hit",
+    "isNew": false,
+    "stock": 35,
+    "image": "img/p16.jpg",
+    "short": "Универсальный GaN‑адаптер для ноутбуков, смартфонов и планшетов.",
+    "specs": [
+      "Мощность 65 Вт",
+      "Три порта (2× USB‑C, 1× USB‑A)",
+      "Технология GaN",
+      "Компактный корпус"
+    ]
+  },
+  {
+    "id": "p17",
+    "title": "Apple Magic Keyboard с Touch ID",
+    "brand": "Apple",
+    "category": "accessories",
+    "price": 19990,
+    "rating": 4.7,
+    "badge": "premium",
+    "isNew": false,
+    "stock": 9,
+    "image": "img/p17.jpg",
+    "short": "Беспроводная клавиатура Apple с удобной разблокировкой по отпечатку.",
+    "specs": [
+      "Клавиатура с низким ходом",
+      "Встроенный Touch ID",
+      "Поддержка Mac с чипом Apple",
+      "Зарядка по USB‑C"
+    ]
+  },
+  {
+    "id": "p18",
+    "title": "Samsung Odyssey 27\" 2K 165 Гц",
+    "brand": "Samsung",
+    "category": "accessories",
+    "price": 32990,
+    "oldPrice": 39990,
+    "rating": 4.6,
+    "badge": "gaming",
+    "isNew": false,
+    "stock": 0,
+    "image": "img/p18.jpg",
+    "short": "Игровой монитор с высокой частотой обновления и минимальными рамками.",
+    "specs": [
+      "Диагональ 27\" QHD",
+      "Частота 165 Гц",
+      "Поддержка G‑SYNC / FreeSync",
+      "Регулировка по высоте"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "seconds": 10,
+  "workers": 20,
+  "requests": 37062,
+  "rps": 3700.6,
+  "p50_ms": 4.89,
+  "p95_ms": 11.45,
+  "p99_ms": 13.86,
+  "status": {
+    "200": 37062
+  },
+  "error_rate_percent": 0,
+  "slo_p95_under_200ms": true
+}
+
